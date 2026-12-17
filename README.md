@@ -1,57 +1,26 @@
-# Portfólio de Desenvolvedor - Analista e Desenvolvedor de Sistemas 💻
+# Olá, eu sou o Leonardo Schoola 👋
 
-Bem-vindo ao meu portfólio no GitHub! Aqui você encontrará projetos desenvolvidos por mim durante o meu curso de Análise e Desenvolvimento de Sistemas, atualmente no segundo semestre. Meu nome é Leonardo Schoola e estou animado para compartilhar meu progresso e aprendizado até agora.
+**Desenvolvedor Front-end** com foco em React e TypeScript, atualmente estudando **Back-end** com Java e Spring Boot.
 
-## Sobre mim / Linguagens ℹ️
+Gosto de transformar necessidades reais de negócio em interfaces simples, responsivas e fáceis de usar.
 
-Sou um estudante dedicado, apaixonado por resolver problemas e criar soluções eficientes. Atualmente, estou focado em aprimorar minhas habilidades em desenvolvimento web, especialmente em HTML, CSS e JavaScript, bem como em Java, utilizando a programação orientada a objetos (POO), e a utilização de APIs utilizando JSON.
+## 🛠️ Tecnologias
 
-## Projetos 🛠️
+- **Front-end:** HTML5 · CSS3 · JavaScript · TypeScript · React · React Router · Angular
+- **Back-end (estudando):** Java · Spring Boot · APIs REST · JWT · MySQL
+- **Ferramentas:** Git · GitHub · Docker · Vercel · VS Code
 
-### [Projeto 1: Template Barbearia]
+## 🚀 Projeto em destaque
 
-- Descrição: Projeto de template de barbearia para donos de pequenas barbearias
-- Tecnologias: React
-- Link: https://leoschoola.github.io/projeto-template-barbearia/
+### 💈 [Fah Cortes — Template de Barbearia](https://github.com/leoschoola/projeto-template-barbearia)
 
+Site completo para barbearias com agendamento online, vitrine de barbeiros, planos, produtos e unidades com mapa, além de painel administrativo com autenticação JWT.
 
-### [Projeto 2: Curiosidade Android]
+- **Tecnologias:** React 19 · TypeScript · React Router · Context API · integração com API REST (Spring Boot)
+- **Demo:** https://projeto-template-barbearia.vercel.app
+- **Código:** https://github.com/leoschoola/projeto-template-barbearia
 
-- Descrição: Site criado para mostrar a história do mascote Android, tendo como propósito estudar a aplicar conceitos estudados no curso de HTML e CSS do Curso em Video
-- Tecnologias: HTML5 e CSS3
-- Link: https://leoschoola.github.io/projeto-android/
+## 📫 Contato
 
-
-### [Projeto 3: Alura+]
-
-- Descrição: Site desenvolvido para mostrar benefícios, vantagens e assinar a Alura+
-- Tecnologias: HTML5 e CSS3
-- Link: https://leoschoola.github.io/projeto-aluraplus/
-
-### [Projeto 4: Meus Links]
-
-- Descrição: Site desenvolvido para divulgar minhas redes sociais e falar de mim
-- Tecnologias: HTML5 e CSS3
-- Link: https://leoschoola.github.io/projeto-portfolio/
-
-### [Projeto 5: Alura Books]
-
-- Descrição: Site desenvolvido para vendas de livros de programação
-- Tecnologias: HTML5 e CSS3
-- Link: https://projeto-book-alura.vercel.app/
-
-### [Projeto 6: Estudando Angular]
-
-- Descrição: Site desenvolvido para estudar o framework Angular
-- Tecnologias: Angular
-- Link: https://angular-leo-schoolas-projects.vercel.app/
-
-## Como Contribuir 🤝
-
-Se você tiver alguma sugestão de melhoria ou quiser contribuir para algum projeto, fique à vontade para abrir uma issue ou enviar um pull request. Estou sempre aberto a novas ideias e oportunidades de aprendizado colaborativo!
-
-## Contato 📧
-
-Se você deseja entrar em contato comigo, pode me encontrar no [LinkedIn](www.linkedin.com/in/leonardoschoola) ou enviar um e-mail para leonardoschooladev@gmail.com.
-
-Fique à vontade para explorar meus projetos e obrigado por visitar meu perfil! 😊🚀
+- [LinkedIn](https://www.linkedin.com/in/leonardoschoola)
+- leonardoschooladev@gmail.com

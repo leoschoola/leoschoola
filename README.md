@@ -13,6 +13,16 @@ Gosto de transformar necessidades reais de negócio em interfaces simples, respo
 
 ## 🚀 Projetos em destaque
 
+### 🐾 [PetVet Farma — Sistema para Pet Shop e Clínica Veterinária](https://github.com/leoschoola/petvet-farma)
+
+Sistema completo para um pet shop que também é farmácia e clínica veterinária: balcão e caixa, estoque por lote e validade, loja online com reserva e entrega, prontuário, vacinas e painel do dono, com acessos separados para cliente, funcionário, veterinária e dono.
+
+- **Front-end:** React 19 · TypeScript · Vite · React Router · mobile first
+- **Back-end:** Java 25 · Spring Boot · Spring Security + JWT · PostgreSQL · Flyway · Swagger · Docker
+- **Qualidade:** testes unitários, de integração (Testcontainers) e E2E (Playwright) · CI com GitHub Actions
+- **Demo (front-end com dados fictícios):** https://petvet-farma.vercel.app
+- **Código:** https://github.com/leoschoola/petvet-farma
+
 ### 💈 [Fah Cortes — Sistema para Barbearias](https://github.com/leoschoola/projeto-template-barbearia)
 
 Aplicação full stack para barbearias: agendamento online com bloqueio de horários, vitrine de barbeiros, planos, produtos e unidades, e painel para o administrador e os barbeiros gerenciarem a agenda.
